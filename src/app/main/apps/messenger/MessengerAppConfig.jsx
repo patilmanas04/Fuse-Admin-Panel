@@ -14,7 +14,7 @@ const MessengerAppConfig = {
 	},
 	routes: [
 		{
-			path: 'apps/messenger',
+			path: 'apps/chats',
 			element: <MessengerApp />,
 			children: [
 				{

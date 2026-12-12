@@ -155,6 +155,7 @@ function Chat(props) {
 	}
 
 	if (!user || !chat || !selectedEmployee) {
+		console.log("Error")
 		return <Error404Page />;
 	}
 

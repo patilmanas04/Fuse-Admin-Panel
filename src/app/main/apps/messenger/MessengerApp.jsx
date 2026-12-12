@@ -37,6 +37,10 @@ const StyledSwipeableDrawer = styled(SwipeableDrawer)(({ theme }) => ({
  * The chat app.
  */
 function MessengerApp() {
+	useEffect(() => {
+		document.title = "Chats"
+	}, [])
+	
 	const location = useLocation();
 	const isMobile = useThemeMediaQuery((theme) => theme.breakpoints.down('lg'));
 	const [mainSidebarOpen, setMainSidebarOpen] = useState(!isMobile);
